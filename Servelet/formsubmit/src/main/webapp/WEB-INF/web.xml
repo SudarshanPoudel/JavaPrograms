@@ -1,0 +1,13 @@
+<!DOCTYPE web-app>
+
+<web-app>
+  <servlet>
+    <servlet-name>formSubmit</servlet-name>
+    <servlet-class>com.example.formSubmit</servlet-class>
+  </servlet>
+
+  <servlet-mapping>
+      <servlet-name>formSubmit</servlet-name>
+      <url-pattern>/submit</url-pattern>
+  </servlet-mapping>
+</web-app>

@@ -1,0 +1,20 @@
+<!DOCTYPE web-app>
+
+<web-app>
+  <servlet>
+    <servlet-name>set-cookie</servlet-name>
+    <servlet-class>com.cookie.SetCookie</servlet-class>
+  </servlet>
+  <servlet>
+    <servlet-name>get-cookie</servlet-name>
+    <servlet-class>com.cookie.GetCookie</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>set-cookie</servlet-name>
+    <url-pattern>/set-cookie</url-pattern>
+  </servlet-mapping>
+  <servlet-mapping>
+    <servlet-name>get-cookie</servlet-name>
+    <url-pattern>/get-cookie</url-pattern>
+  </servlet-mapping>
+</web-app>

@@ -1,0 +1,16 @@
+<!DOCTYPE web-app>
+
+<web-app>
+  <servlet>
+    <servlet-name>allFormParam</servlet-name>
+    <servlet-class>com.example.AllFormParam</servlet-class>
+    <init-param>
+      <param-name>heading</param-name>
+      <param-value>Welcome</param-value>
+    </init-param>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>allFormParam</servlet-name>
+    <url-pattern>/param</url-pattern>
+  </servlet-mapping>
+</web-app>
