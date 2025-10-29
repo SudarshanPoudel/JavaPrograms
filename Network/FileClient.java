@@ -16,11 +16,11 @@ public class FileClient {
 
         String message = ins.nextLine();
         if (message.equals("OK")){
-            StringBuilder content = new StringBuilder();
+            String content = "";
             while (ins.hasNextLine()) {
-                content.append(ins.nextLine()).append("\n");
+                content += ins.nextLine() + "\n";
             }
-            System.out.println(content.toString());
+            System.out.println(content);
         }
         else {
             System.out.println(message);
